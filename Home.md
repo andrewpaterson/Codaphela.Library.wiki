@@ -1,2 +1,4 @@
-Unamanged Data
-[Arrays](Array)
+Unmanaged Data
+
+* [Arrays](Array)
+* [Primitives](Primitive)
