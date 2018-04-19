@@ -1,1 +1,1 @@
-Welcome to the Codaphela.Library wiki!
+[Data](../Array)
