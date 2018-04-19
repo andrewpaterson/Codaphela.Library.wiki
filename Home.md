@@ -1,1 +1,1 @@
-[Data](../Array)
+[Data](Array)
